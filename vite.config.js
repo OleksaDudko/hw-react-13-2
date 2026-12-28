@@ -12,5 +12,5 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: "/hw-react-13/"
+  base: "/hw-react-13-2/"
 })
